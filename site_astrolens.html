@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Astrolens – Univers</title>
+<link rel="stylesheet" href="site_astrolens.css">
+</head>
+
+<body>
+
+<div id="panel">
+    <div id="stars"></div>
+    <div id="panelText">Bienvenue dans Astrolens</div>
+</div>
+
+<header id="hero">
+    <div class="topbar">
+      <nav id="navbar">
+    <ul>
+        <li><a href="#mission" class="nav-link">À propos</a></li>
+        <li><a href="#galaxies" class="nav-link">Galaxies</a></li>
+        <li><a href="#all-planets" class="nav-link">Planètes</a></li>
+        <li><a href="#phenomenes" class="nav-link">Phénomènes</a></li>
+        <li><a href="#decouvertes" class="nav-link">Découvertes</a></li>
+        <li><a href="#actualites-futur" class="nav-link">Actualités</a></li>
+
+    </ul>
+</nav>
+</div>
+        <div class="logo">
+            <img src="img/logo.png" alt="Astrolens Logo">
+        </div>
+
+
+    <div class="hero-text">
+        <h1>Explorez l'univers</h1>
+        <p>Plongez dans les mystères cosmiques, les galaxies immenses, les étoiles brillantes et les phénomènes extraordinaires qui façonnent l'espace.</p>
+    </div>
+
+    <div class="solar-system">
+        <div class="sun"></div>
+     
+        <div class="orbit" id="orbit-mercure">
+            <div class="planet" id="mercure"></div>
+        </div>
+        <div class="orbit" id="orbit-venus">
+            <div class="planet" id="venus"></div>
+        </div>
+        <div class="orbit" id="orbit-terre">
+            <div class="planet" id="terre"></div>
+        </div>
+        <div class="orbit" id="orbit-mars">
+            <div class="planet" id="mars"></div>
+        </div>
+        <div class="orbit" id="orbit-jupiter">
+            <div class="planet" id="jupiter"></div>
+        </div>
+        <div class="orbit" id="orbit-saturne">
+            <div class="planet" id="saturne"></div>
+        </div>
+        <div class="orbit" id="orbit-uranus">
+            <div class="planet" id="uranus"></div>
+        </div>
+        <div class="orbit" id="orbit-neptune">
+            <div class="planet" id="neptune"></div>
+        </div>
+    </div>
+</header>
+
+<main id="main-content">
+    <section id="mission" class="section">
+        <div class="content-wrapper mission-wrapper">
+            <div class="mission-text">
+                <h2>Notre Mission</h2>
+                <p>Astrolens est votre portail personnel vers les merveilles de l'univers. Notre mission est de rendre l'astronomie accessible et fascinante pour tous, des néophytes curieux aux astronomes amateurs. Explorez avec nous les secrets des objets célestes les plus lointains et découvrez la beauté infinie du cosmos.</p>
+                <p>À travers une expérience immersive et des contenus vérifiés scientifiquement, nous souhaitons inspirer la prochaine génération d'explorateurs spatiaux et de penseurs curieux.</p>
+            </div>
+            <div class="mission-logo">
+                <img src="img/logo.png" alt="Astrolens Logo">
+            </div>
+        </div>
+    </section>
+    <section id="introduction" class="section univers-section">
+        <div class="content-wrapper univers-wrapper">
+            <div class="univers-image">
+                <a href="img/voie_lactée.jpg"><img src="img/voie_lactée.jpg" alt="Nébuleuse cosmique"></a>
+            </div>
+            <div class="univers-text">
+                <h2>L'Univers Infini</h2>
+                <p>L'univers est un vaste espace contenant tout ce qui existe : la matière, l'énergie, l'espace et le temps. Depuis le Big Bang il y a environ 13,8 milliards d'années, l'univers n'a cessé de s'étendre et d'évoluer.</p>
+                <p>Notre galaxie, la Voie Lactée, abrite plus de 100 milliards d'étoiles, dont notre Soleil. Et pourtant, elle n'est qu'une parmi les centaines de milliards de galaxies qui peuplent l'univers observable.</p>
+                <p>Chaque nuit, lorsque vous regardez le ciel, vous contemplez une infime partie d'un cosmos en expansion constante, où les lois de la physique créent des phénomènes d'une beauté et d'une complexité inimaginables.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galaxies" class="section galaxies-section">
+    <div class="content-wrapper galaxies-content">
+        
+        <div class="galaxies-big-text">
+            <span>G</span>
+            <span>A</span>
+            <span>L</span>
+            <span>A</span>
+            <span>X</span>
+            <span>I</span>
+            <span>E</span>
+            <span>S</span>
+        </div>
+
+        <p class="galaxies-subtitle">
+            Plongez au cœur des îles d’étoiles qui structurent l’univers.
+        </p>
+        <div class="galaxies-description">
+            <p>
+                Les galaxies sont d’immenses ensembles de milliards d’étoiles, de gaz, de poussières 
+                et de matière noire. Elles se regroupent en amas et superamas, formant la toile cosmique 
+                qui s’étend dans toutes les directions. 
+            </p>
+            <p>
+                Notre maison, la Voie lactée, n’est qu’une galaxie parmi des centaines de milliards d’autres, 
+                dont certaines, comme Andromède, s’étendent sur plus de 200 000 années-lumière.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="all-planets" class="section planets-detailed-section">
+
+    <div class="planet-full-bg" id="planetFullBg"></div>
+    <div class="planet-overlay"></div>
+
+    <div class="content-wrapper planets-grid-wrapper">
+        <h2>Les 8 Merveilles</h2>
+        
+        <div class="planet-row" id="p-row-1">
+            <div class="planet-card" data-img="img/mercure.jpg" data-color="#a9a9a9">
+                <div class="pc-content">
+                    <h3>Mercure</h3>
+                    <div class="pc-img"><div class="planet-sphere mercury"></div></div>
+                    <div class="pc-desc">
+                        <h4>La Messagère</h4>
+                        <p>La plus proche du Soleil, brûlée par le jour et glacée par la nuit. Un monde de cratères sans atmosphère.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="planet-card" data-img="img/venus.jpg" data-color="#e6d3a8">
+                <div class="pc-content">
+                    <h3>Vénus</h3>
+                    <div class="pc-img"><div class="planet-sphere venus"></div></div>
+                    <div class="pc-desc">
+                        <h4>L'Étoile du Berger</h4>
+                        <p>Une atmosphère toxique et une chaleur écrasante. La jumelle infernale de la Terre.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="planet-card" data-img="img/terre.jpg" data-color="#4f86f7">
+                <div class="pc-content">
+                    <h3>Terre</h3>
+                    <div class="pc-img"><div class="planet-sphere earth"></div></div>
+                    <div class="pc-desc">
+                        <h4>Le Berceau</h4>
+                        <p>Notre maison. La seule planète connue abritant la vie, protégée par son champ magnétique.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="planet-row" id="p-row-2">
+            <div class="planet-card" data-img="img/mars.jpg" data-color="#c1440e">
+                <div class="pc-content">
+                    <h3>Mars</h3>
+                    <div class="pc-img"><div class="planet-sphere mars"></div></div>
+                    <div class="pc-desc">
+                        <h4>La Rouge</h4>
+                        <p>Des déserts de rouille et le plus haut volcan du système solaire. La prochaine frontière.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="planet-card" data-img="img/jupiter.jpg" data-color="#d8c9a8">
+                <div class="pc-content">
+                    <h3>Jupiter</h3>
+                    <div class="pc-img"><div class="planet-sphere jupiter"></div></div>
+                    <div class="pc-desc">
+                        <h4>Le Roi</h4>
+                        <p>La géante gazeuse qui protège le système. Sa tache rouge est une tempête séculaire.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="planet-card" data-img="img/saturne.jpg" data-color="#d7c588">
+                <div class="pc-content">
+                    <h3>Saturne</h3>
+                    <div class="pc-img"><div class="planet-sphere saturn"></div></div>
+                    <div class="pc-desc">
+                        <h4>Le Seigneur des Anneaux</h4>
+                        <p>Célèbre pour ses anneaux spectaculaires composés de glace et de roche.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="planet-row" id="p-row-3">
+            <div class="planet-card" data-img="img/uranus.jpg" data-color="#a6e1e5">
+                <div class="pc-content">
+                    <h3>Uranus</h3>
+                    <div class="pc-img"><div class="planet-sphere uranus"></div></div>
+                    <div class="pc-desc">
+                        <h4>La Glacée</h4>
+                        <p>Elle tourne sur le côté. Une géante de glace au bleu pâle mystérieux.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="planet-card" data-img="img/neptune.jpg" data-color="#4a77e2">
+                <div class="pc-content">
+                    <h3>Neptune</h3>
+                    <div class="pc-img"><div class="planet-sphere neptune"></div></div>
+                    <div class="pc-desc">
+                        <h4>La Venteuse</h4>
+                        <p>La plus lointaine. Des vents supersoniques balaient sa surface bleu profond.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+   <section id="phenomenes" class="section phenomena-section">
+    <div class="content-wrapper">
+        <h2 class="section-title">Phénomènes Cosmiques</h2>
+        
+        <div class="phenomena-stack" id="phenomenaStack">
+           
+            <div class="phenom-card" style="--idx: 0">
+                <div class="phenom-bg" style="background-image: url('img/trou\ noir.jpg');"></div>
+                <div class="phenom-content">
+                    <h3 class="phenom-title">01. Le Trou Noir</h3>
+                    <div class="phenom-text">
+                        <p>Un astre si dense que même la lumière ne peut s'en échapper. Il déforme l'espace-temps autour de son horizon des événements.</p>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="phenom-card" style="--idx: 1">
+                <div class="phenom-bg" style="background-image: url('img/supernova.jpg');"></div>
+                <div class="phenom-content">
+                    <h3 class="phenom-title">02. La Supernova</h3>
+                    <div class="phenom-text">
+                        <p>L'explosion cataclysmique d'une étoile en fin de vie, libérant autant d'énergie qu'une galaxie entière pendant quelques semaines.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="phenom-card" style="--idx: 2">
+                <div class="phenom-bg" style="background-image: url('img/nebuleuse.jpg');"></div>
+                <div class="phenom-content">
+                    <h3 class="phenom-title">03. La Nébuleuse</h3>
+                    <div class="phenom-text">
+                        <p>De gigantesques nuages de gaz et de poussières où naissent les futures étoiles sous l'effet de la gravité.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="phenom-card" style="--idx: 3">
+                <div class="phenom-bg" style="background-image: url('img/pulsar.jpg');"></div>
+                <div class="phenom-content">
+                    <h3 class="phenom-title">04. Le Pulsar</h3>
+                    <div class="phenom-text">
+                        <p>Une étoile à neutrons en rotation rapide qui émet des faisceaux de rayonnement électromagnétique comme un phare cosmique.</p>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="phenom-card" style="--idx: 4">
+                <div class="phenom-bg" style="background-image: url('img/eclipse.jpg');"></div>
+                <div class="phenom-content">
+                    <h3 class="phenom-title">05. L'Éclipse Totale</h3>
+                    <div class="phenom-text">
+                        <p>L'alignement parfait de trois corps célestes, plongeant une partie d'un monde dans l'obscurité totale en plein jour.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="decouvertes" class="section discoveries-section">
+    <div class="content-wrapper discoveries-wrapper">
+
+        <div class="discoveries-image-collage" id="discoveryCollage">
+        
+            <div class="discovery-image" id="discovery-1" 
+                 data-title="L'Héliocentrisme (1543)" 
+                 data-text="Copernic et Galilée ont bouleversé notre vision du monde en prouvant que la Terre tourne autour du Soleil, et non l'inverse. Cette découverte a marqué le début de l'astronomie moderne."
+                 style="background-image: url('img/sys\ solaire.jpg');">
+            </div>
+    
+            <div class="discovery-image" id="discovery-2"
+                 data-title="L'Expansion de l'Univers (1929)" 
+                 data-text="Grâce à ses observations, Edwin Hubble a découvert que les galaxies s'éloignent les unes des autres, prouvant que l'univers est en expansion constante depuis le Big Bang."
+                 style="background-image: url('img/hubble.jpg');">
+            </div>
+        
+            <div class="discovery-image" id="discovery-3"
+                 data-title="Les Exoplanètes (1995)" 
+                 data-text="La découverte de 51 Pegasi b, la première planète en orbite autour d'une étoile semblable au Soleil, a ouvert un champ de recherche immense : la quête de mondes potentiellement habitables."
+                 style="background-image: url('img/exoplanete.jpg');">
+            </div>
+        
+            <div class="discovery-image" id="discovery-4"
+                 data-title="Les Ondes Gravitationnelles (2015)" 
+                 data-text="Prédites par Einstein, ces 'vibrations' de l'espace-temps, détectées lors de la fusion de deux trous noirs, nous permettent d'écouter les événements les plus violents du cosmos."
+                 style="background-image: url('img/onde.jpg');">
+            </div>
+           
+            <div class="discovery-image" id="discovery-5"
+                 data-title="Le Fond Diffus Cosmologique (1964)" 
+                 data-text="C'est le plus ancien rayonnement de l'univers, un écho lumineux du Big Bang. Son étude nous a permis de comprendre l'âge et la composition de notre univers."
+                 style="background-image: url('img/fondif.jpg');">
+            </div>
+        </div>
+
+        <div class="discoveries-text-content">
+            <h2 class="section-title">Découvertes Clés</h2>
+            <h3 id="discoveryTitle">Cliquez sur une image</h3>
+            <p id="discoveryText">Pour découvrir les moments qui ont changé à jamais notre compréhension du cosmos.</p>
+        </div>
+    </div>
+</section>
+
+<section id="actualites-futur" class="section events-section">
+    <div class="content-wrapper events-wrapper">
+
+        <div class="events-intro">
+            <h2 class="section-title">Actualités & <br>Futurs Événements</h2>
+            <p>Découvrez les missions qui façonneront 2026. Un voyage vers l'inconnu où chaque date marque une nouvelle frontière franchie par l'humanité.</p>
+        </div>
+
+        <div class="events-cards-container">
+            <div class="event-card" style="--event-idx: 0;">
+                <div class="event-bg" style="background-image: url('img/artemis.jpg');"></div>
+                <div class="event-content">
+                    <div class="event-header">
+                        <span class="event-number">01</span>
+                        <h3>Artemis V</h3>
+                    </div>
+                    <p class="event-date">Mars 2026</p>
+                    <div class="event-description">
+                        <p>La NASA établit sa première base lunaire permanente. Un pas de géant vers l'autonomie sur un autre monde.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card" style="--event-idx: 1;">
+                <div class="event-bg" style="background-image: url('img/fusee.png');"></div>
+                <div class="event-content">
+                    <div class="event-header">
+                        <span class="event-number">02</span>
+                        <h3>Dragonfly</h3>
+                    </div>
+                    <p class="event-date">Juin 2026</p>
+                    <div class="event-description">
+                        <p>Déploiement d'un drone sur Titan. Exploration des lacs de méthane et recherche de chimie prébiotique.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card" style="--event-idx: 2;">
+                <div class="event-bg" style="background-image: url('img/j.png');"></div>
+                <div class="event-content">
+                    <div class="event-header">
+                        <span class="event-number">03</span>
+                        <h3>JWST 2.0</h3>
+                    </div>
+                    <p class="event-date">Août 2026</p>
+                    <div class="event-description">
+                        <p>Analyse atmosphérique d'une exoplanète en zone habitable. Sommes-nous vraiment seuls ?</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card" style="--event-idx: 3;">
+                <div class="event-bg" style="background-image: url('img/fusss.jpg');"></div>
+                <div class="event-content">
+                    <div class="event-header">
+                        <span class="event-number">04</span>
+                        <h3>Mars Return</h3>
+                    </div>
+                    <p class="event-date">Octobre 2026</p>
+                    <div class="event-description">
+                        <p>Récupération des échantillons de Perseverance. La science martienne entre dans une nouvelle ère.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="event-card" style="--event-idx: 5;">
+                <div class="event-bg" style="background-image: url('img/SPACEsu.png');"></div>
+                <div class="event-content">
+                    <div class="event-header">
+                        <span class="event-number">05</span>
+                        <h3>Space Summit</h3>
+                    </div>
+                    <p class="event-date">Décembre 2026</p>
+                    <div class="event-description">
+                        <p>Réunion mondiale pour les traités de colonisation spatiale. Définir les lois du futur cosmos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="conclusion" class="section conclusion-section">
+    <div class="conclusion-bg"></div>
+    <div class="content-wrapper conclusion-content">
+        <h2 class="section-title">À Bientôt dans les Étoiles !</h2>
+        <p class="farewell-message">Merci d'avoir exploré l'univers d'Astrolens avec nous. Nous espérons sincèrement que ce voyage cosmique vous a inspiré, émerveillé et éveillé votre curiosité pour les mystères infinis qui nous entourent. Continuez à lever les yeux vers le ciel, car les découvertes les plus fascinantes attendent toujours d'être faites.</p>
+        <p class="farewell-signature">L'équipe Astrolens</p>
+    </div>
+</section>
+
+<footer class="space-footer">
+    <div class="footer-bg"></div>
+
+    <div class="footer-content">
+   
+        <div class="footer-top">
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="Astrolens Logo" class="footer-logo-img">
+                <h3 class="footer-logo-text">ASTROLENS</h3>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" title="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            
+            <div class="link-column">
+                <h4>Le Cosmos</h4>
+                <ul>
+                    <li><a href="#mission">Notre Mission</a></li>
+                    <li><a href="#galaxies">Les Galaxies</a></li>
+                    <li><a href="#etoiles">Cycle Stellaire</a></li>
+                    <li><a href="#planetes">Les 8 Planètes</a></li>
+                </ul>
+            </div>
+
+            <div class="link-column">
+                <h4>Mystères</h4>
+                <ul>
+                    <li><a href="#phenomenes">Trous Noirs</a></li>
+                    <li><a href="#phenomenes">Supernovas</a></li>
+                    <li><a href="#phenomenes">Nébuleuses</a></li>
+                    <li><a href="#systeme">Système Solaire</a></li>
+                </ul>
+            </div>
+
+            <div class="link-column">
+                <h4>Horizons</h4>
+                <ul>
+                    <li><a href="#decouvertes">Découvertes Clés</a></li>
+                    <li><a href="#actualites-futur">Missions 2026</a></li>
+                    <li><a href="#actualites-futur">Projet Artemis V</a></li>
+                    <li><a href="#conclusion">Au Revoir</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                <p>2025 Astrolens. Exploration infinie.</p>
+                <p>Conçu avec passion  pour les curieux de l'espace.</p>
+            </div>
+            
+            <div class="footer-visual-fx">
+                <div class="f-star s1"></div>
+                <div class="f-star s2"></div>
+                <div class="f-comet"></div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="site_astrolens.js"></script>
+</body>
+</html>
